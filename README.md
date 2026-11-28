@@ -1,5 +1,5 @@
 Jason Ezeokobe | Business Analytics Portfolio
-About Me
+About Me: 
 My name is Jason Ezeokobe, and I study Health Informatics at Franklin University. I’m interested in healthcare analytics because it brings together data questions and decisions that affect how organizations deliver care. I want to build the skills to take a public dataset, check what it contains, and explain what its results could help a team investigate.
 For my capstone, I’m using data from the Centers for Medicare & Medicaid Services to compare acute care hospitals in Indiana, Michigan, Ohio, and Wisconsin. I’m learning Python and pandas as I work through the project, from preserving facility IDs during import to checking which hospitals have usable ratings and readmission measures. I chose this project because the same dataset lets me practice preparing data, comparing groups, and communicating the limits of a finding.
 My goal for this portfolio is to show how I work through an analysis and explain it to someone who may never open the code. I plan to share figures and a reproducible workflow so readers can trace the reported results back to the source data.
